@@ -5,7 +5,7 @@
 
 Период: сентябрь 2026. Отчёт обновлён 26.09.2026.
 
-Всего находок: 13 — одиннадцать дефектов и два предложения по улучшению.
+Всего 13 находок — 11 баг-репортов и 2 предложения по улучшению. Для BUG-008 ещё нужно исключить влияние окружения.
 
 ## Сводка находок
 
@@ -18,7 +18,7 @@
 | [BUG-005](BUG-005-arti-keyboard-overlap.md) | Клавиатура перекрывает поле ввода в Арти | Android | Major | High |
 | [BUG-006](BUG-006-ai-task-no-scroll.md) | Не прокручивается окно задания с ИИ-проверкой | Android | Critical | High |
 | [BUG-007](BUG-007-audio-pitch-on-speedup.md) | Звук повышается по тону при ускорении видео | Android | Major | Medium |
-| [BUG-008](BUG-008-play-download-vpn.md) | Приложение не скачивается из Google Play при VPN | Android | Major | Low |
+| [BUG-008](BUG-008-play-download-vpn.md) | Приложение не скачивается из Google Play при VPN (причина не установлена) | Android | Major | Low |
 | [BUG-009](BUG-009-chains-task.md) | В задании «Цепи» не найти элементы из инструкции | Android | Major | High |
 | [BUG-010](BUG-010-note-keyboard-no-scroll.md) | Заметка к шагу не прокручивается при наборе | Android | Major | Medium |
 | [BUG-011](BUG-011-text-truncated-no-scroll.md) | Текст шага обрезан, прокрутка не работает | iOS | Critical | High |
